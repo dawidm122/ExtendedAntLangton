@@ -1,0 +1,32 @@
+-szerokosc=64
+-dlugosc=64
+-liczba_mrowek=10
+
+#############################
+-liczba_mrowek_klasycznych=0
+#############################
+
+##############################
+-liczba_mrowek_losowych=10
+-rozklad_liczb_losowych=3
+# 0 - Uniform
+# 1 - Binomial
+# 2 - Geometric
+# 3 - Poisson
+##############################
+
+###############################
+-liczba_mrowek_pamietajacych=0
+###############################
+
+#############################
+-liczba_mrowek_liniowych=3
+-ilosc_krokow_w_jednym_kierunku=10
+#############################
+
+############################
+-liczba_mrowek_skaczacych=5
+############################
+
+-ilosc_tur=100
+-plik_wynikowy=C:/Users/dawid/Desktop/output.gif
